@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T13:44:09.752Z",
+  "lastUpdated": "2026-12-04T08:29:25.919Z",
   "releaseStatus": "🔥 PREORDERS AVAILABLE",
   "prediction": "Official release date: November 19, 2026",
   "releaseDate": "2026-11-19T00:00:00",
@@ -13,7 +13,7 @@
   },
   "psPreorder": {
     "status": "Available",
-    "price": "$79.99 Standard / $99.99 Ultimate"
+    "price": "$79.99 Standard / $80.00 Ultimate"
   },
   "xboxPreorder": {
     "status": "Available",
@@ -33,7 +33,7 @@
       },
       "psPreorder": {
         "status": "Available",
-        "price": "$79.99 Standard / $99.99 Ultimate"
+        "price": "$79.99 Standard / $80.00 Ultimate"
       },
       "xboxPreorder": {
         "status": "Available",
@@ -57,7 +57,7 @@
       },
       "xboxPreorder": {
         "status": "Available",
-        "price": "39,99 € Standard / 49,99 € Ultimate"
+        "price": "39,99 € Standard / 59,99 € Ultimate"
       }
     },
     "SEK": {
@@ -77,7 +77,7 @@
       },
       "xboxPreorder": {
         "status": "Available",
-        "price": "548 kr Standard / 599 kr Ultimate"
+        "price": "669 kr Standard / 719 kr Ultimate"
       }
     },
     "GBP": {
@@ -117,7 +117,7 @@
       },
       "xboxPreorder": {
         "status": "Available",
-        "price": "AU$34.95 Standard / AU$37.45 Ultimate"
+        "price": "AU$37.45 Standard / AU$39.95 Ultimate"
       }
     }
   },
@@ -129,6 +129,12 @@
   },
   "newswire": [
     {
+      "title": "Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store",
+      "link": "https://www.rockstargames.com/newswire/article/759127o57o8148",
+      "date": "December 3, 2026",
+      "summary": "The official Grand Theft Auto VI Collection at the Rockstar Store has been updated with a haul of new apparel and collectibles inspired by Grand Theft Auto VI."
+    },
+    {
       "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
       "link": "https://www.rockstargames.com/newswire/article/178ok8411a55o5",
       "date": "November 23, 2026",
@@ -139,12 +145,6 @@
       "link": "https://www.rockstargames.com/newswire/article/39akk424a9oo53",
       "date": "November 19, 2026",
       "summary": "Today we are proud to announce that Grand Theft Auto VI is now available worldwide for PlayStation 5 and XBOX Series X|S."
-    },
-    {
-      "title": "Pre-Load Grand Theft Auto VI Now",
-      "link": "https://www.rockstargames.com/newswire/article/89834o94713o21",
-      "date": "November 10, 2026",
-      "summary": "Pre-loading is now available for everyone who has pre-ordered Grand Theft Auto VI digitally. Players who pre-ordered the code-in-box version can also activate their code and begin pre-loading as soon as it&rsquo;s received. If you still have yet to..."
     }
   ],
   "gtaviTrailers": [
