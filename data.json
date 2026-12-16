@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T11:55:36.606Z",
+  "lastUpdated": "2026-12-16T05:49:42.894Z",
   "releaseStatus": "🔥 PREORDERS AVAILABLE",
   "prediction": "Official release date: November 19, 2026",
   "releaseDate": "2026-11-19T00:00:00",
@@ -17,7 +17,7 @@
   },
   "xboxPreorder": {
     "status": "Available",
-    "price": "$39.99 Standard / $49.99 Ultimate"
+    "price": "$34.99 Standard / $39.99 Ultimate"
   },
   "priceMarkets": {
     "USD": {
@@ -37,7 +37,7 @@
       },
       "xboxPreorder": {
         "status": "Available",
-        "price": "$39.99 Standard / $49.99 Ultimate"
+        "price": "$34.99 Standard / $39.99 Ultimate"
       }
     },
     "EUR": {
@@ -117,7 +117,7 @@
       },
       "xboxPreorder": {
         "status": "Available",
-        "price": "AU$30.38 Standard / AU$37.45 Ultimate"
+        "price": "AU$30.38 Standard / AU$31.46 Ultimate"
       }
     }
   },
