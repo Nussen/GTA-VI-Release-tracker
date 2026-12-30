@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-30T16:54:13.351Z",
+  "lastUpdated": "2026-12-30T22:42:52.619Z",
   "releaseStatus": "🔥 PREORDERS AVAILABLE",
   "prediction": "Official release date: November 19, 2026",
   "releaseDate": "2026-11-19T00:00:00",
   "playstation": {
-    "status": "Pre-order available",
+    "status": "Not listed",
     "url": "https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-GTAVISTANDARD001"
   },
   "xbox": {
@@ -12,8 +12,7 @@
     "url": "https://www.xbox.com/en-us/games/store/grand-theft-auto-vi/9p3h4968grsm"
   },
   "psPreorder": {
-    "status": "Available",
-    "price": "$79.99 Standard / $99.99 Ultimate"
+    "status": "Not available"
   },
   "xboxPreorder": {
     "status": "Available",
@@ -24,7 +23,7 @@
       "label": "United States (USD)",
       "currency": "USD",
       "playstation": {
-        "status": "Pre-order available",
+        "status": "Not listed",
         "url": "https://store.playstation.com/en-us/product/EP1004-PPSA01547_00-GTAVISTANDARD001"
       },
       "xbox": {
@@ -32,8 +31,7 @@
         "url": "https://www.xbox.com/en-us/games/store/grand-theft-auto-vi/9p3h4968grsm"
       },
       "psPreorder": {
-        "status": "Available",
-        "price": "$79.99 Standard / $99.99 Ultimate"
+        "status": "Not available"
       },
       "xboxPreorder": {
         "status": "Available",
@@ -44,7 +42,7 @@
       "label": "Euro area (EUR)",
       "currency": "EUR",
       "playstation": {
-        "status": "Pre-order available",
+        "status": "Not listed",
         "url": "https://store.playstation.com/de-de/product/EP1004-PPSA01547_00-GTAVISTANDARD001"
       },
       "xbox": {
@@ -52,8 +50,7 @@
         "url": "https://www.xbox.com/de-de/games/store/grand-theft-auto-vi/9p3h4968grsm"
       },
       "psPreorder": {
-        "status": "Available",
-        "price": "79,99 € Standard / 80,00 € Ultimate"
+        "status": "Not available"
       },
       "xboxPreorder": {
         "status": "Available",
@@ -64,7 +61,7 @@
       "label": "Sweden (SEK)",
       "currency": "SEK",
       "playstation": {
-        "status": "Pre-order available",
+        "status": "Not listed",
         "url": "https://store.playstation.com/sv-se/concept/10000730"
       },
       "xbox": {
@@ -72,8 +69,7 @@
         "url": "https://www.xbox.com/sv-se/games/store/grand-theft-auto-vi/9nl3wwnzlzzn"
       },
       "psPreorder": {
-        "status": "Available",
-        "price": "899 kr Standard / 1 149 kr Ultimate"
+        "status": "Not available"
       },
       "xboxPreorder": {
         "status": "Available",
@@ -84,7 +80,7 @@
       "label": "United Kingdom (GBP)",
       "currency": "GBP",
       "playstation": {
-        "status": "Pre-order available",
+        "status": "Not listed",
         "url": "https://store.playstation.com/en-gb/product/EP1004-PPSA01547_00-GTAVISTANDARD001"
       },
       "xbox": {
@@ -92,8 +88,7 @@
         "url": "https://www.xbox.com/en-gb/games/store/grand-theft-auto-vi/9p3h4968grsm"
       },
       "psPreorder": {
-        "status": "Available",
-        "price": "£69.99 Standard / £89.99 Ultimate"
+        "status": "Not available"
       },
       "xboxPreorder": {
         "status": "Available",
@@ -104,7 +99,7 @@
       "label": "Australia (AUD)",
       "currency": "AUD",
       "playstation": {
-        "status": "Pre-order available",
+        "status": "Not listed",
         "url": "https://store.playstation.com/en-au/product/EP1004-PPSA38500_00-GTAVISTANDARD001"
       },
       "xbox": {
@@ -112,8 +107,7 @@
         "url": "https://www.xbox.com/en-au/games/store/grand-theft-auto-vi/9nl3wwnzlzzn"
       },
       "psPreorder": {
-        "status": "Available",
-        "price": "AU$129.95 Standard / AU$159.95 Ultimate"
+        "status": "Not available"
       },
       "xboxPreorder": {
         "status": "Available",
@@ -124,7 +118,7 @@
   "regions": {
     "US": "LIVE",
     "Europe": "LIVE",
-    "Japan": "LIVE",
+    "Japan": "Pending",
     "Australia": "LIVE"
   },
   "newswire": [
